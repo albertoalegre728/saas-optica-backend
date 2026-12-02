@@ -1,0 +1,15 @@
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Application\bin\Debug\net10.0\Optica.Application.deps.json
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Application\bin\Debug\net10.0\Optica.Application.dll
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Application\bin\Debug\net10.0\Optica.Application.pdb
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Application\bin\Debug\net10.0\Optica.Domain.dll
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Application\bin\Debug\net10.0\Optica.Domain.pdb
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Application\obj\Debug\net10.0\Optica.Application.csproj.AssemblyReference.cache
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Application\obj\Debug\net10.0\Optica.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Application\obj\Debug\net10.0\Optica.Application.AssemblyInfoInputs.cache
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Application\obj\Debug\net10.0\Optica.Application.AssemblyInfo.cs
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Application\obj\Debug\net10.0\Optica.Application.csproj.CoreCompileInputs.cache
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Application\obj\Debug\net10.0\Optica.A.D9725255.Up2Date
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Application\obj\Debug\net10.0\Optica.Application.dll
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Application\obj\Debug\net10.0\refint\Optica.Application.dll
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Application\obj\Debug\net10.0\Optica.Application.pdb
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Application\obj\Debug\net10.0\ref\Optica.Application.dll

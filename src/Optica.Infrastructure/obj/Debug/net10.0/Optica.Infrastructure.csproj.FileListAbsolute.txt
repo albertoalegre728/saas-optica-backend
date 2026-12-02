@@ -1,0 +1,17 @@
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\bin\Debug\net10.0\Optica.Infrastructure.deps.json
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\bin\Debug\net10.0\Optica.Infrastructure.dll
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\bin\Debug\net10.0\Optica.Infrastructure.pdb
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\bin\Debug\net10.0\Optica.Application.dll
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\bin\Debug\net10.0\Optica.Domain.dll
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\bin\Debug\net10.0\Optica.Application.pdb
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\bin\Debug\net10.0\Optica.Domain.pdb
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\obj\Debug\net10.0\Optica.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\obj\Debug\net10.0\Optica.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\obj\Debug\net10.0\Optica.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\obj\Debug\net10.0\Optica.Infrastructure.AssemblyInfo.cs
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\obj\Debug\net10.0\Optica.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\obj\Debug\net10.0\Optica.I.A2482BBC.Up2Date
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\obj\Debug\net10.0\Optica.Infrastructure.dll
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\obj\Debug\net10.0\refint\Optica.Infrastructure.dll
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\obj\Debug\net10.0\Optica.Infrastructure.pdb
+C:\Users\USER\Documents\programacion\optica2026\src\Optica.Infrastructure\obj\Debug\net10.0\ref\Optica.Infrastructure.dll
